@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/sleproject/static/css/main.53e562ad.css",
+    "main.js": "/sleproject/static/js/main.cb666a8c.js",
+    "static/js/453.f68523dc.chunk.js": "/sleproject/static/js/453.f68523dc.chunk.js",
+    "static/media/cleaning.webp": "/sleproject/static/media/cleaning.75e0ed1475331585f01f.webp",
+    "index.html": "/sleproject/index.html",
+    "main.53e562ad.css.map": "/sleproject/static/css/main.53e562ad.css.map",
+    "main.cb666a8c.js.map": "/sleproject/static/js/main.cb666a8c.js.map",
+    "453.f68523dc.chunk.js.map": "/sleproject/static/js/453.f68523dc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.53e562ad.css",
+    "static/js/main.cb666a8c.js"
+  ]
+}
